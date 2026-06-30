@@ -1,0 +1,16 @@
+{
+  "name": "AutoMobile",
+  "short_name": "AutoMobile",
+  "description": "Buy, sell, share rides, and connect with car enthusiasts. Commission-based vehicle sales, trust-based ride sharing, community events, travel resources, maps, and music.",
+  "start_url": "https://www.automobile.direct/",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#1a1a1a",
+  "orientation": "portrait-primary",
+  "scope": "https://www.automobile.direct/",
+  "lang": "en-CA",
+  "categories": ["auto", "lifestyle", "social", "travel"],
+  "icons": [],
+  "screenshots": [],
+  "prefer_related_applications": false
+}

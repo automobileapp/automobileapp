@@ -1,0 +1,17 @@
+name = "automobile"
+compatibility_date = "2024-01-01"
+
+# Cloudflare Pages configuration
+# Zone ID: b8c48ffe8adc97589a1f61b96de450ba
+# Domain: automobile.direct / www.automobile.direct
+
+[env.production]
+name = "automobile"
+
+[[env.production.routes]]
+pattern = "automobile.direct/*"
+zone_id = "b8c48ffe8adc97589a1f61b96de450ba"
+
+[[env.production.routes]]
+pattern = "www.automobile.direct/*"
+zone_id = "b8c48ffe8adc97589a1f61b96de450ba"

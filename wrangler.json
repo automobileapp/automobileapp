@@ -1,0 +1,51 @@
+*** Begin Patch
+*** Update File: wrangler.json
+@@
+-{// wrangler.json
+-"name": "automobileprojectapp",
+-	"name": "automobileapp",
+-	"compatibility_date": "2025-10-08",
+-	"compatibility_flags": ["nodejs_compat"],
+-	"main": "./dist/_worker.js/index.js",
+-	"assets": {
+-		"directory": "./dist",
+-		"binding": "ASSETS"
+-	},
+-	"observability": {
+-		"enabled": true
+-	},
+-	"upload_source_maps": true
+-}
++{
++  "name": "automobileapp",
++  "version": "0.1.0",
++  "compatibility_date": "2025-10-08",
++  "compatibility_flags": ["nodejs_compat"],
++  "main": "./dist/_worker/index.js",
++  "assets": {
++    "directory": "./dist",
++    "binding": "ASSETS"
++  },
++  "observability": {
++    "enabled": true
++  },
++  "upload_source_maps": true,
++  "build": {
++    "command": "npm run build"
++  }
++}
+*** End Patch
+"name": "automobileprojectapp",
+	"name": "automobileapp",
+	"compatibility_date": "2025-10-08",
+	"compatibility_flags": ["nodejs_compat"],
+	"main": "./dist/_worker.js/index.js",
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS"
+	},
+	"observability": {
+		"enabled": true
+	},
+	"upload_source_maps": true
+}

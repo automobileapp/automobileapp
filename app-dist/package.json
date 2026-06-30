@@ -1,0 +1,13 @@
+{
+  "name": "automobile",
+  "version": "1.0.0",
+  "description": "AutoMobile - Commission Based Vehicle Sales & Community Platform",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler pages deploy . --project-name=automobile",
+    "preview": "wrangler pages dev ."
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}

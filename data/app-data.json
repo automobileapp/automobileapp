@@ -1,0 +1,24 @@
+{
+  "profile": {
+    "id": "profile-1",
+    "name": "Ava",
+    "handle": "@ava",
+    "bio": "Host",
+    "updatedAt": "2026-06-30T06:00:42.399Z"
+  },
+  "events": [],
+  "listings": [
+    {
+      "id": "listing-1782799242420",
+      "createdAt": "2026-06-30T06:00:42.420Z",
+      "commission": 1200,
+      "title": "Lexus IS 300",
+      "year": 2018,
+      "make": "Lexus",
+      "model": "IS 300",
+      "kilometers": 90000,
+      "salePrice": 24000,
+      "sellerName": "Ava"
+    }
+  ]
+}
